@@ -5,20 +5,20 @@
 class Acli < Formula
   desc "Software to interact with Atlassian Cloud from the terminal"
   homepage "https://developer.atlassian.com/cloud/acli/reference/commands/"
-  version "1.3.41-stable"
+  version "1.3.42-stable"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://acli.atlassian.com/darwin/1.3.41-stable/acli_1.3.41-stable_darwin_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "38185ef345e820a8512bdc69c6f6543304b644774c376446569866591c97cfb2"
+      url "https://acli.atlassian.com/darwin/1.3.42-stable/acli_1.3.42-stable_darwin_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "6dd83aa7e40ce2a9b192f476840ac93866e5cf5a60fd463afcc7f7487d409630"
 
       define_method(:install) do
         bin.install "acli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://acli.atlassian.com/darwin/1.3.41-stable/acli_1.3.41-stable_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "2e859178c6b5079374e28a486f9e11d38a942cfb49457f60ab76d04146518912"
+      url "https://acli.atlassian.com/darwin/1.3.42-stable/acli_1.3.42-stable_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "af986b4ebcd9bcc3c60515b60b3057f7ae11e9139dee72502d46192c6a5aff9e"
 
       define_method(:install) do
         bin.install "acli"
@@ -28,15 +28,15 @@ class Acli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://acli.atlassian.com/linux/1.3.41-stable/acli_1.3.41-stable_linux_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "fbc8cd5fa1476dfa045ea91d259157d3910e6b8b46eebe7be2d43d9bdcd69541"
+      url "https://acli.atlassian.com/linux/1.3.42-stable/acli_1.3.42-stable_linux_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "140d0a3a688cec7e1aa209a3592b129669ce983109da063c3539b4a930021967"
       define_method(:install) do
         bin.install "acli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://acli.atlassian.com/linux/1.3.41-stable/acli_1.3.41-stable_linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "8fc76175d2b1e11f9b9a817160c51115d023fcac548a041ec1cc6a4c73ac17ba"
+      url "https://acli.atlassian.com/linux/1.3.42-stable/acli_1.3.42-stable_linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "5342418e889b5f90f7d6f7c66ecb8049f3d2429eaddbf0913cb78682139010b7"
       define_method(:install) do
         bin.install "acli"
       end
